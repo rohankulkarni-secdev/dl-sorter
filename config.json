@@ -1,0 +1,18 @@
+{
+    ".jpg": "Images",
+    ".jpeg": "Images",
+    ".png": "Images",
+    ".pdf": "PDFs",
+    ".docx": "WordDocs",
+    ".mp4": "Videos",
+    ".zip": "Archives",
+    ".exe": "Installers",
+    ".dmg": "Installers",
+    ".mp3": "Audio",
+    ".flac": "Audio",
+    ".ogg": "Audio",
+    ".opus": "Audio",
+    ".txt": "TextDocs",
+    ".heic":"Images",
+    ".iso":"DiscImages"
+}
